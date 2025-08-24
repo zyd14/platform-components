@@ -1,0 +1,4 @@
+type: dagster.UvRunComponent
+
+attributes:
+  execution:
